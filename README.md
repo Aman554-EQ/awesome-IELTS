@@ -146,6 +146,7 @@ Additional IELTS websites and official preparation materials that can help you f
 - [IELTS.org — Official Preparation Resources](https://ielts.org/take-a-test/preparation-resources)
 - [British Council — IELTS Preparation Materials](https://takeielts.britishcouncil.org/prepare/ielts-preparation-materials)
 - [IDP IELTS](https://www.idp.com/ielts/)
+- [Word Atlas (Ciguang) — Open-Source Illustrated IELTS Vocabulary (CC BY 4.0, 6,200+ Stars)](https://github.com/designfuchen/word-atlas) — Free zero-signup [web explorer](https://0xlei.tech/words/) and 100% offline FSRS-6 [iOS app](https://apps.apple.com/app/id6827459612) with 7,298 illustrated words and 14,596 UK & US voiced example sentences.
 
 
 ---
